@@ -1,0 +1,11 @@
+{
+  "name": "family-connect-functions",
+  "description": "Push notifications for Family Connect (new messages + incoming calls)",
+  "engines": { "node": "20" },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.3.0",
+    "firebase-functions": "^5.0.0"
+  },
+  "private": true
+}
