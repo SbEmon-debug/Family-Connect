@@ -1,0 +1,30 @@
+
+{
+  "project_info": {
+    "project_number": "1061047890282",
+    "project_id": "family-connect-aebe3",
+    "storage_bucket": "family-connect-aebe3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1061047890282:android:9b70af8b302f2c9d8bf513",
+        "android_client_info": {
+          "package_name": "com.familyconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeRuoVa3bp2ayYIW685JBDFsfyOQM4yg0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
